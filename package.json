@@ -1,0 +1,13 @@
+{
+  "name": "jose-local-claims-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 claims.test.mjs",
+    "check": "node --check claims.mjs && node --check claims.test.mjs"
+  },
+  "dependencies": {
+    "jose": "6.2.14"
+  }
+}
